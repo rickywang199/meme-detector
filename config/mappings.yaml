@@ -1,0 +1,8 @@
+mappings:
+  thumbs_up: memes/thumbs-up.jpg
+  thumbs_down: memes/thumbs-down.gif
+  hands_up: memes/hands-up.gif
+display:
+  overlay: false
+  show_name: true
+  dwell_frames: 25
